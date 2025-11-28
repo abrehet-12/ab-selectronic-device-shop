@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background: #111;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 60px;
+    margin-right: 30px;
+}
+
+.nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav a:hover {
+    color: #00aaff;
+}
+
+
+.hero {
+    background: url("https://via.placeholder.com/1200x400") no-repeat center/cover;
+    height: 350px;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 40px;
+}
+
+.hero p {
+    font-size: 25px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.feature-box {
+    text-align: center;
+}
+
+.feature-box img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.feature-box h3 {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+@media (max-width:600px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 120px;
+        margin-bottom: 10px;
+
+    }
+
+    .nav a {
+        display: block;
+        margin: 8px 0;
+        font-size: 18px;
+    }
+
+    .service-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .service-card {
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .service-card img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .buy-btn {
+        width: 100%;
+        font-size: 18px;
+        padding: 12px;
+    }
+
+    .title {
+        font-size: 20px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .footer p {
+        font-size: 14px;
+        text-align: center;
+        padding: 10px;
+        line-height: 22px;
+    }
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    background: palevioletred;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}

@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background: #111;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 60px;
+    margin-right: 30px;
+}
+
+.nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+.contact-section {
+    max-width: 600px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+button {
+    padding: 12px 30px;
+    background: #00aaff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #0077cc;
+}
+
+@media (max-width:600px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 120px;
+        margin-bottom: 10px;
+
+    }
+
+    .nav a {
+        display: block;
+        margin: 8px 0;
+        font-size: 18px;
+    }
+
+    .service-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .service-card {
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .service-card img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .buy-btn {
+        width: 100%;
+        font-size: 18px;
+        padding: 12px;
+    }
+
+    .title {
+        font-size: 20px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .footer p {
+        font-size: 14px;
+        text-align: center;
+        padding: 10px;
+        line-height: 22px;
+    }
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    background: palevioletred;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
