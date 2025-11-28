@@ -61,12 +61,35 @@ body {
     font-size: 20px;
 }
 
+
 h1 {
     text-align: center;
 }
 
 p {
     text-align: center;
+}
+
+
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    background: palevioletred;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
 }
 
 @media (max-width:600px) {
@@ -76,10 +99,24 @@ p {
         padding: 10px;
     }
 
+    .nav a {
+        color: white;
+        margin-right: 20px;
+        text-decoration: none;
+        font-size: 18px;
+    }
+
     .logo {
         width: 120px;
         margin-bottom: 10px;
 
+    }
+
+    .nav a {
+
+        margin: 8px 0;
+        font-size: 15px;
+        flex-direction: row;
     }
 
     .nav a {
@@ -124,24 +161,4 @@ p {
         padding: 10px;
         line-height: 22px;
     }
-}
-
-html,
-body {
-    height: 100%;
-    margin: 0;
-}
-
-
-body {
-    display: flex;
-    flex-direction: column;
-}
-
-.footer {
-    background: palevioletred;
-    color: black;
-    text-align: center;
-    padding: 15px;
-    margin-top: auto;
 }

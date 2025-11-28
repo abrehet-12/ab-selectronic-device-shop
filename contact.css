@@ -47,6 +47,27 @@ button:hover {
     background: #0077cc;
 }
 
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    background: palevioletred;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
 @media (max-width:600px) {
     .header {
         flex-direction: column;
@@ -90,6 +111,13 @@ button:hover {
         padding: 12px;
     }
 
+    .nav a {
+
+        margin: 8px 0;
+        font-size: 15px;
+        flex-direction: row;
+    }
+
     .title {
         font-size: 20px;
         padding: 10px;
@@ -102,24 +130,4 @@ button:hover {
         padding: 10px;
         line-height: 22px;
     }
-}
-
-html,
-body {
-    height: 100%;
-    margin: 0;
-
-}
-
-body {
-    display: flex;
-    flex-direction: column;
-}
-
-.footer {
-    background: palevioletred;
-    color: black;
-    text-align: center;
-    padding: 15px;
-    margin-top: auto;
 }

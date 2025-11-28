@@ -45,11 +45,53 @@ body {
     border-radius: 10px;
 }
 
+
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    background: palevioletred;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
 @media (max-width:600px) {
     .header {
         flex-direction: column;
         text-align: center;
         padding: 10px;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 40px;
+    }
+
+    .header {
+        background: #111;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+    }
+
+    .nav a {
+
+        margin: 8px 0;
+        font-size: 15px;
+        flex-direction: row;
     }
 
     .logo {
@@ -100,23 +142,4 @@ body {
         padding: 10px;
         line-height: 22px;
     }
-}
-
-html,
-body {
-    height: 100%;
-    margin: 0;
-}
-
-body {
-    display: flex;
-    flex-direction: column;
-}
-
-.footer {
-    background: palevioletred;
-    color: black;
-    text-align: center;
-    padding: 15px;
-    margin-top: auto;
 }

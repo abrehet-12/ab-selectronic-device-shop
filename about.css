@@ -40,6 +40,26 @@ body {
     font-size: 25px;
 }
 
+html,
+body {
+    height: 100%;
+    margin: 0;
+
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    background: palevioletred;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
 @media (max-width:600px) {
     .header {
         flex-direction: column;
@@ -83,6 +103,13 @@ body {
         padding: 12px;
     }
 
+    .nav a {
+
+        margin: 8px 0;
+        font-size: 15px;
+        flex-direction: row;
+    }
+
     .title {
         font-size: 20px;
         padding: 10px;
@@ -95,25 +122,4 @@ body {
         padding: 10px;
         line-height: 22px;
     }
-}
-
-
-html,
-body {
-    height: 100%;
-    margin: 0;
-
-}
-
-body {
-    display: flex;
-    flex-direction: column;
-}
-
-.footer {
-    background: palevioletred;
-    color: black;
-    text-align: center;
-    padding: 15px;
-    margin-top: auto;
 }

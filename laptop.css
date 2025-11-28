@@ -74,9 +74,29 @@ body {
     box-shadow: 0 2px 5px;
 }
 
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    background: palevioletred;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
 @media (max-width:600px) {
     .header {
-        flex-direction: column;
+        flex-direction: row;
         text-align: center;
         padding: 10px;
     }
@@ -88,9 +108,10 @@ body {
     }
 
     .nav a {
-        display: block;
+
         margin: 8px 0;
-        font-size: 18px;
+        font-size: 15px;
+        flex-direction: row;
     }
 
     .service-grid {
@@ -129,23 +150,4 @@ body {
         padding: 10px;
         line-height: 22px;
     }
-}
-
-html,
-body {
-    height: 100%;
-    margin: 0;
-}
-
-body {
-    display: flex;
-    flex-direction: column;
-}
-
-.footer {
-    background: palevioletred;
-    color: black;
-    text-align: center;
-    padding: 15px;
-    margin-top: auto;
 }
